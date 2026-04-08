@@ -1,0 +1,139 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Production_Cmp\\Production_Cmp_Sychronise_Process\\Backup_Code\\SmartEnergyApp\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{9A7F04EA-13C7-4BA6-91D1-D93CB5021A85}|SmartEnergyApp\\SmartEnergyApp.csproj|c:\\production_cmp\\production_cmp_sychronise_process\\backup_code\\smartenergyapp\\smartenergyapp\\models\\energydata.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9A7F04EA-13C7-4BA6-91D1-D93CB5021A85}|SmartEnergyApp\\SmartEnergyApp.csproj|solutionrelative:smartenergyapp\\models\\energydata.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9A7F04EA-13C7-4BA6-91D1-D93CB5021A85}|SmartEnergyApp\\SmartEnergyApp.csproj|c:\\production_cmp\\production_cmp_sychronise_process\\backup_code\\smartenergyapp\\smartenergyapp\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{9A7F04EA-13C7-4BA6-91D1-D93CB5021A85}|SmartEnergyApp\\SmartEnergyApp.csproj|solutionrelative:smartenergyapp\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9A7F04EA-13C7-4BA6-91D1-D93CB5021A85}|SmartEnergyApp\\SmartEnergyApp.csproj|c:\\production_cmp\\production_cmp_sychronise_process\\backup_code\\smartenergyapp\\smartenergyapp\\views\\home\\result.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{9A7F04EA-13C7-4BA6-91D1-D93CB5021A85}|SmartEnergyApp\\SmartEnergyApp.csproj|solutionrelative:smartenergyapp\\views\\home\\result.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9A7F04EA-13C7-4BA6-91D1-D93CB5021A85}|SmartEnergyApp\\SmartEnergyApp.csproj|c:\\production_cmp\\production_cmp_sychronise_process\\backup_code\\smartenergyapp\\smartenergyapp\\models\\predictionresult.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9A7F04EA-13C7-4BA6-91D1-D93CB5021A85}|SmartEnergyApp\\SmartEnergyApp.csproj|solutionrelative:smartenergyapp\\models\\predictionresult.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9A7F04EA-13C7-4BA6-91D1-D93CB5021A85}|SmartEnergyApp\\SmartEnergyApp.csproj|c:\\production_cmp\\production_cmp_sychronise_process\\backup_code\\smartenergyapp\\smartenergyapp\\services\\mlservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9A7F04EA-13C7-4BA6-91D1-D93CB5021A85}|SmartEnergyApp\\SmartEnergyApp.csproj|solutionrelative:smartenergyapp\\services\\mlservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9A7F04EA-13C7-4BA6-91D1-D93CB5021A85}|SmartEnergyApp\\SmartEnergyApp.csproj|c:\\production_cmp\\production_cmp_sychronise_process\\backup_code\\smartenergyapp\\smartenergyapp\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9A7F04EA-13C7-4BA6-91D1-D93CB5021A85}|SmartEnergyApp\\SmartEnergyApp.csproj|solutionrelative:smartenergyapp\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9A7F04EA-13C7-4BA6-91D1-D93CB5021A85}|SmartEnergyApp\\SmartEnergyApp.csproj|c:\\production_cmp\\production_cmp_sychronise_process\\backup_code\\smartenergyapp\\smartenergyapp\\smartenergyapp.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{9A7F04EA-13C7-4BA6-91D1-D93CB5021A85}|SmartEnergyApp\\SmartEnergyApp.csproj|solutionrelative:smartenergyapp\\smartenergyapp.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 5,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "HomeController.cs",
+              "DocumentMoniker": "C:\\Production_Cmp\\Production_Cmp_Sychronise_Process\\Backup_Code\\SmartEnergyApp\\SmartEnergyApp\\Controllers\\HomeController.cs",
+              "RelativeDocumentMoniker": "SmartEnergyApp\\Controllers\\HomeController.cs",
+              "ToolTip": "C:\\Production_Cmp\\Production_Cmp_Sychronise_Process\\Backup_Code\\SmartEnergyApp\\SmartEnergyApp\\Controllers\\HomeController.cs",
+              "RelativeToolTip": "SmartEnergyApp\\Controllers\\HomeController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAC4AAAAPAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-08T17:55:54.281Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "MLService.cs",
+              "DocumentMoniker": "C:\\Production_Cmp\\Production_Cmp_Sychronise_Process\\Backup_Code\\SmartEnergyApp\\SmartEnergyApp\\Services\\MLService.cs",
+              "RelativeDocumentMoniker": "SmartEnergyApp\\Services\\MLService.cs",
+              "ToolTip": "C:\\Production_Cmp\\Production_Cmp_Sychronise_Process\\Backup_Code\\SmartEnergyApp\\SmartEnergyApp\\Services\\MLService.cs",
+              "RelativeToolTip": "SmartEnergyApp\\Services\\MLService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAADcAAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-08T17:54:37.296Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "PredictionResult.cs",
+              "DocumentMoniker": "C:\\Production_Cmp\\Production_Cmp_Sychronise_Process\\Backup_Code\\SmartEnergyApp\\SmartEnergyApp\\Models\\PredictionResult.cs",
+              "RelativeDocumentMoniker": "SmartEnergyApp\\Models\\PredictionResult.cs",
+              "ToolTip": "C:\\Production_Cmp\\Production_Cmp_Sychronise_Process\\Backup_Code\\SmartEnergyApp\\SmartEnergyApp\\Models\\PredictionResult.cs",
+              "RelativeToolTip": "SmartEnergyApp\\Models\\PredictionResult.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAyAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-08T17:54:11.319Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Result.cshtml",
+              "DocumentMoniker": "C:\\Production_Cmp\\Production_Cmp_Sychronise_Process\\Backup_Code\\SmartEnergyApp\\SmartEnergyApp\\Views\\Home\\Result.cshtml",
+              "RelativeDocumentMoniker": "SmartEnergyApp\\Views\\Home\\Result.cshtml",
+              "ToolTip": "C:\\Production_Cmp\\Production_Cmp_Sychronise_Process\\Backup_Code\\SmartEnergyApp\\SmartEnergyApp\\Views\\Home\\Result.cshtml",
+              "RelativeToolTip": "SmartEnergyApp\\Views\\Home\\Result.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-04-08T18:00:33.302Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Production_Cmp\\Production_Cmp_Sychronise_Process\\Backup_Code\\SmartEnergyApp\\SmartEnergyApp\\Views\\Home\\Index.cshtml",
+              "RelativeDocumentMoniker": "SmartEnergyApp\\Views\\Home\\Index.cshtml",
+              "ToolTip": "C:\\Production_Cmp\\Production_Cmp_Sychronise_Process\\Backup_Code\\SmartEnergyApp\\SmartEnergyApp\\Views\\Home\\Index.cshtml",
+              "RelativeToolTip": "SmartEnergyApp\\Views\\Home\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABgAAAADAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-04-08T17:59:59.518Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "EnergyData.cs",
+              "DocumentMoniker": "C:\\Production_Cmp\\Production_Cmp_Sychronise_Process\\Backup_Code\\SmartEnergyApp\\SmartEnergyApp\\Models\\EnergyData.cs",
+              "RelativeDocumentMoniker": "SmartEnergyApp\\Models\\EnergyData.cs",
+              "ToolTip": "C:\\Production_Cmp\\Production_Cmp_Sychronise_Process\\Backup_Code\\SmartEnergyApp\\SmartEnergyApp\\Models\\EnergyData.cs",
+              "RelativeToolTip": "SmartEnergyApp\\Models\\EnergyData.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAA0AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-08T17:54:01.104Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "SmartEnergyApp",
+              "DocumentMoniker": "C:\\Production_Cmp\\Production_Cmp_Sychronise_Process\\Backup_Code\\SmartEnergyApp\\SmartEnergyApp\\SmartEnergyApp.csproj",
+              "RelativeDocumentMoniker": "SmartEnergyApp\\SmartEnergyApp.csproj",
+              "ToolTip": "C:\\Production_Cmp\\Production_Cmp_Sychronise_Process\\Backup_Code\\SmartEnergyApp\\SmartEnergyApp\\SmartEnergyApp.csproj",
+              "RelativeToolTip": "SmartEnergyApp\\SmartEnergyApp.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-04-08T17:56:20.803Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
